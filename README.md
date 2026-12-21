@@ -26,6 +26,7 @@ Beginner-friendly Python notes and practice code. Every part has one markdown fi
 | 16 | Packages, pip & Virtual Environment | [Packages pip and Virtual Environment.md](Packages%20pip%20and%20Virtual%20Environment.md) |
 | 17 | File Handling | [File Handling.md](File%20Handling.md) |
 | 18 | Exception Handling | [Exception Handling.md](Exception%20Handling.md) |
+| 19 | Classes & Objects | [Classes and Objects.md](Classes%20and%20Objects.md) |
 
 ### Part 1 — Introduction to Python
 What Python is, why it is worth learning, installing Python and VS Code, running your first program, comments, and how Python works internally (bytecode and the PVM).
@@ -81,6 +82,9 @@ Why files keep data after the program stops, `open()` and the `"r"` / `"w"` / `"
 ### Part 18: Exception Handling
 What an exception is and how to read a traceback, the common exceptions (`ValueError`, `TypeError`, `ZeroDivisionError`, `KeyError` and more), `try` / `except` and why specific exceptions go before `Exception`, why to avoid a bare `except:`, `else` and `finally` and when each one runs, raising your own errors with `raise`, custom exceptions like `OutOfStockError`, the exception hierarchy, real-life uses, an ATM simulator homework, and seven interview questions.
 
+### Part 19: Classes & Objects
+Why OOP beats thousands of loose variables, class as a blueprint and object as one real instance, creating a class and objects, `__init__` and what `self` means, why changing `s1.age` does not change `s2.age`, methods like `show()` and `change_course()`, storing objects in a list and filtering them, a student marks homework with `add_mark()` / `average()` and finding the top student, and six interview questions.
+
 ---
 
 ## Files in this repo
@@ -105,6 +109,7 @@ What an exception is and how to read a traceback, the common exceptions (`ValueE
 | `Packages pip and Virtual Environment.md` | Part 16 notes |
 | `File Handling.md` | Part 17 notes |
 | `Exception Handling.md` | Part 18 notes |
+| `Classes and Objects.md` | Part 19 notes |
 | `main.py` | Working practice code for the current part |
 | `shop/` | Example package used in Part 16 (`billing.py`, `discount.py`) |
 | `requirements.txt` | Packages for this project, install with `pip install -r requirements.txt` |
