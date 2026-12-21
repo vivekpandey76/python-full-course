@@ -1,6 +1,6 @@
-# Strings
+[🏠 Home](../README.md) · **Part 7 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 7 of the course. Simple explanations, real examples, nothing extra.
+# Strings
 
 ---
 
@@ -518,3 +518,8 @@ Two steps: `split()` makes the list, the `for` loop prints one item per turn.
 - **`split()`** string → list, **`join()`** list → string. `split()` breaks on spaces by default.
 - **f-strings** (`f"... {name} ..."`) are the default way to mix variables into text — no `str()` needed.
 - **Strings are immutable.** Methods never edit the original, they return a new string — so write `name = name.upper()`.
+
+---
+
+| [← Part 6: Loops](06-loops.md) | [🏠 All Parts](../README.md#course-contents) | [Part 8: Lists →](08-lists.md) |
+|:---|:---:|---:|

@@ -1,6 +1,6 @@
-# Sets
+[🏠 Home](../README.md) · **Part 10 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 10 of the course. Code first, short explanations, nothing extra.
+# Sets
 
 ---
 
@@ -525,3 +525,8 @@ print(set(a) & set(b))
 ```
 {3, 4}
 ```
+
+---
+
+| [← Part 9: Tuples](09-tuples.md) | [🏠 All Parts](../README.md#course-contents) | [Part 11: Dictionaries →](11-dictionaries.md) |
+|:---|:---:|---:|

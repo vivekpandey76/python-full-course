@@ -1,6 +1,6 @@
-# Lists
+[🏠 Home](../README.md) · **Part 8 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 8 of the course. Code first, short explanations, nothing extra.
+# Lists
 
 ---
 
@@ -564,3 +564,8 @@ Start with an **empty** list, loop through the original, and append an item only
 - **`reverse()`** changes the original, `[::-1]` gives a new list.
 - **`b = a` is not a copy** — use `a.copy()`, `list(a)`, or `a[:]`.
 - **`[x for x in list if condition]`** is a loop + `append()` in one line.
+
+---
+
+| [← Part 7: Strings](07-strings.md) | [🏠 All Parts](../README.md#course-contents) | [Part 9: Tuples →](09-tuples.md) |
+|:---|:---:|---:|

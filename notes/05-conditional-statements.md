@@ -1,6 +1,6 @@
-# Conditional Statements
+[🏠 Home](../README.md) · **Part 5 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 5 of the course. Simple explanations, real examples, nothing extra.
+# Conditional Statements
 
 ---
 
@@ -512,3 +512,8 @@ Part 4 ended with a `ZeroDivisionError` we could not avoid. This is the fix — 
 - `if` accepts **any** value, not just comparisons. `0`, `0.0`, `""`, `None` and `False` are **falsy**; everything else is **truthy**.
 - `if name:` is the standard way to check that a string is not empty.
 - `"0"` is a non-empty string, so it is truthy. Convert input with `int()` before testing numbers.
+
+---
+
+| [← Part 4: Operators](04-operators.md) | [🏠 All Parts](../README.md#course-contents) | [Part 6: Loops →](06-loops.md) |
+|:---|:---:|---:|

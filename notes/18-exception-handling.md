@@ -1,6 +1,6 @@
-# Exception Handling
+[🏠 Home](../README.md) · **Part 18 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 18 of the course. Code first, short explanations, nothing extra.
+# Exception Handling
 
 An **exception** is an error that happens while the program is running. If nobody handles it, Python stops the program and prints a traceback. Exception handling lets you catch the error, show a clear message, and keep the program alive.
 
@@ -184,7 +184,6 @@ def check_age(age):
         raise ValueError("Age is less than 18")
     print("You are eligible to vote.")
 
-
 for age in [15, 20]:
     try:
         check_age(age)
@@ -218,12 +217,10 @@ Why bother? `OutOfStockError` tells the reader exactly what went wrong. A plain 
 class OutOfStockError(Exception):
     pass
 
-
 def place_order(stock, quantity):
     if quantity > stock:
         raise OutOfStockError(f"Only {stock} items left")
     print("Order placed")
-
 
 try:
     place_order(5, 8)
@@ -297,7 +294,6 @@ except LookupError:
 ```python
 class InsufficientBalanceError(Exception):
     pass
-
 
 balance = 10000
 
@@ -376,3 +372,8 @@ Create a class that inherits from `Exception`, e.g. `class OutOfStockError(Excep
 **7. Does `finally` run if there is a `return` inside `try`?**
 
 Yes. `finally` runs before the function actually returns.
+
+---
+
+| [← Part 17: File Handling](17-file-handling.md) | [🏠 All Parts](../README.md#course-contents) | [Part 19: Classes & Objects →](19-classes-and-objects.md) |
+|:---|:---:|---:|

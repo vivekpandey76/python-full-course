@@ -1,6 +1,6 @@
-# Functions
+[🏠 Home](../README.md) · **Part 13 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 13 of the course. Code first, short explanations, nothing extra.
+# Functions
 
 ---
 
@@ -508,3 +508,8 @@ print(reverse("python"))
 ```
 nohtyp
 ```
+
+---
+
+| [← Part 12: Interview Questions on Collections](12-interview-questions-on-collections.md) | [🏠 All Parts](../README.md#course-contents) | [Part 14: Scope & Lambda →](14-scope-and-lambda.md) |
+|:---|:---:|---:|

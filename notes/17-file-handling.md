@@ -1,6 +1,6 @@
-# File Handling
+[🏠 Home](../README.md) · **Part 17 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 17 of the course. Code first, short explanations, nothing extra.
+# File Handling
 
 File handling is how Python stores, reads, updates and manages data in files such as `.txt`, `.csv`, `.json` and `.log`. Variables disappear when the program stops. Files keep the data saved.
 
@@ -289,3 +289,8 @@ Python raises `FileNotFoundError`. In `"w"` or `"a"` mode the file is created in
 **6. What is the difference between `json.dump()` and `json.dumps()`?**
 
 `json.dump()` writes Python data into a file. `json.dumps()` returns it as a JSON string. Same for `json.load()` (from a file) and `json.loads()` (from a string).
+
+---
+
+| [← Part 16: Packages, pip & Virtual Environment](16-packages-pip-and-virtual-environment.md) | [🏠 All Parts](../README.md#course-contents) | [Part 18: Exception Handling →](18-exception-handling.md) |
+|:---|:---:|---:|

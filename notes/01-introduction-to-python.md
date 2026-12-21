@@ -1,6 +1,6 @@
-# Introduction to Python
+[🏠 Home](../README.md) · **Part 1 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 1 of the course. Theory kept short and practical — only what you actually need to know.
+# Introduction to Python
 
 ---
 
@@ -173,3 +173,8 @@ This prints the actual bytecode instructions the PVM will run. Useful once, just
 - Install Python first, then VS Code, then the Python extension.
 - `print()` displays output; `#` and `'''...'''` create comments.
 - Your code is compiled to bytecode, and the PVM runs that bytecode on the CPU.
+
+---
+
+| &nbsp; | [🏠 All Parts](../README.md#course-contents) | [Part 2: Variables & Data Types →](02-variables-and-data-types.md) |
+|:---|:---:|---:|

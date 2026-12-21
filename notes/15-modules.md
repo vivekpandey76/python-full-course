@@ -1,6 +1,6 @@
-# Modules
+[🏠 Home](../README.md) · **Part 15 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 15 of the course. Code first, short explanations, nothing extra.
+# Modules
 
 ---
 
@@ -426,3 +426,8 @@ AttributeError: module 'random' has no attribute 'randint'
 ```
 
 Python finds your `random.py` in the current folder before the built-in one. Never name your files after built-in modules (`random.py`, `math.py`, `os.py`). Rename it and delete the `__pycache__` folder.
+
+---
+
+| [← Part 14: Scope & Lambda](14-scope-and-lambda.md) | [🏠 All Parts](../README.md#course-contents) | [Part 16: Packages, pip & Virtual Environment →](16-packages-pip-and-virtual-environment.md) |
+|:---|:---:|---:|

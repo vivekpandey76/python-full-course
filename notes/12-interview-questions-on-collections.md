@@ -1,6 +1,8 @@
+[🏠 Home](../README.md) · **Part 12 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
+
 # Interview Questions on Lists, Tuples, Dictionaries and Sets
 
-Notes for Part 12 of the course. Common interview questions on Python collections. Code first, short explanations, nothing extra.
+Common interview questions on Python collections.
 
 ---
 
@@ -321,3 +323,8 @@ How it works, step by step:
 | 1 | 7 | 2 | `{2: 0}` | Yes, print `[0, 1]` and stop |
 
 One pass through the list. The dictionary makes each `in` check fast, so we avoid a slow nested loop.
+
+---
+
+| [← Part 11: Dictionaries](11-dictionaries.md) | [🏠 All Parts](../README.md#course-contents) | [Part 13: Functions →](13-functions.md) |
+|:---|:---:|---:|

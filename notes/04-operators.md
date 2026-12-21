@@ -1,6 +1,6 @@
-# Operators
+[🏠 Home](../README.md) · **Part 4 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 4 of the course. Simple explanations, real examples, nothing extra.
+# Operators
 
 ---
 
@@ -563,13 +563,11 @@ print("floor divide:", a // b)     # 3
 print("modulus:", a % b)           # 1
 print("power:", a ** b)            # 1000
 
-
 # --- Assignment Operators ---
 x = 12
 x += 5        # x = x + 5  → 17
 x -= 5        # x = x - 5  → 12
 print(x)                           # 12
-
 
 # --- Comparison Operators ---
 a = 19
@@ -583,7 +581,6 @@ print(age < 18)                    # False
 print(age >= 18)                   # True
 print(age <= 18)                   # True
 
-
 # --- Logical Operators ---
 print(True and True)               # True
 print(True and False)              # False
@@ -596,7 +593,6 @@ print(False or True)               # True
 print(False or False)              # False
 
 print(not True)                    # False
-
 
 # --- Operator Precedence ---
 z = 10 + 15 * 10
@@ -721,3 +717,8 @@ One `False` is enough to make `and` return `False`. Swap `and` for `or` and the 
 - **Logical:** `and` needs both true, `or` needs at least one true, `not` flips it. They short-circuit, so the right side may never run.
 - **Precedence** decides evaluation order: `()` → `**` → `* / // %` → `+ -` → comparisons → `not` → `and` → `or`.
 - `10 + 15 * 10` is `160`, not `250`. When in doubt, use brackets — they are free and they make your intent clear.
+
+---
+
+| [← Part 3: Type Conversion & User Input](03-type-conversion-and-user-input.md) | [🏠 All Parts](../README.md#course-contents) | [Part 5: Conditional Statements →](05-conditional-statements.md) |
+|:---|:---:|---:|

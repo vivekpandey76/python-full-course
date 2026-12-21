@@ -1,6 +1,6 @@
-# Loops
+[🏠 Home](../README.md) · **Part 6 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 6 of the course. Simple explanations, real examples, nothing extra.
+# Loops
 
 ---
 
@@ -491,3 +491,8 @@ Same nested loop as section 6 — only the outer `range()` changed. A negative `
 - **`break`** exits the loop immediately. **`continue`** skips only the current turn. **`pass`** does nothing and just fills a required block.
 - **Loop `else`** runs only when the loop ended without a `break`. It lines up with `for` / `while`, not with `if`.
 - `% 10` gets the last digit, `// 10` removes it — the standard pair for digit-by-digit work.
+
+---
+
+| [← Part 5: Conditional Statements](05-conditional-statements.md) | [🏠 All Parts](../README.md#course-contents) | [Part 7: Strings →](07-strings.md) |
+|:---|:---:|---:|

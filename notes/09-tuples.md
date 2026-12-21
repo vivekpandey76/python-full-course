@@ -1,6 +1,6 @@
-# Tuples
+[🏠 Home](../README.md) · **Part 9 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 9 of the course. Code first, short explanations, nothing extra.
+# Tuples
 
 ---
 
@@ -447,3 +447,8 @@ Because brackets alone mean grouping, the same as in `(2 + 3) * 4`. The **comma*
 **4. Can a tuple be a dictionary key?**
 
 Yes — as long as everything inside it is immutable. Dictionary keys must be hashable, and tuples of immutable items are. A list can never be a key. But `(1, 2, [3])` cannot be a key either, because it contains a list.
+
+---
+
+| [← Part 8: Lists](08-lists.md) | [🏠 All Parts](../README.md#course-contents) | [Part 10: Sets →](10-sets.md) |
+|:---|:---:|---:|

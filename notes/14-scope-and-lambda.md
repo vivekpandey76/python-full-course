@@ -1,6 +1,6 @@
-# Scope & Lambda
+[🏠 Home](../README.md) · **Part 14 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 14 of the course. Code first, short explanations, nothing extra.
+# Scope & Lambda
 
 ---
 
@@ -462,3 +462,8 @@ print(sorted(words, key=lambda w: len(w)))
 ```
 ['fig', 'kiwi', 'apple', 'banana']
 ```
+
+---
+
+| [← Part 13: Functions](13-functions.md) | [🏠 All Parts](../README.md#course-contents) | [Part 15: Modules →](15-modules.md) |
+|:---|:---:|---:|

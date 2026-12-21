@@ -1,6 +1,6 @@
-# Classes & Objects
+[🏠 Home](../README.md) · **Part 19 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 19 of the course. Code first, short explanations, nothing extra.
+# Classes & Objects
 
 This is the start of **OOP (Object-Oriented Programming)**. We build a small Student Management app step by step: one class, many students, each with their own data.
 
@@ -45,7 +45,6 @@ One class, as many objects as you want. Each object keeps its own data.
 class Student:
     pass
 
-
 s1 = Student()
 s2 = Student()
 
@@ -84,7 +83,6 @@ class Student:
         self.age = age
         self.email = email
         self.course = course
-
 
 s1 = Student("Aman", 20, "aman@gmail.com", "Python")
 s2 = Student("Riya", 22, "riya@gmail.com", "Java")
@@ -150,7 +148,6 @@ class Student:
 
     def change_course(self, new_course):
         self.course = new_course
-
 
 s1 = Student("Aman", 20, "aman@gmail.com", "Python")
 
@@ -248,7 +245,6 @@ class Student:
             return 0
         return sum(self.marks) / len(self.marks)
 
-
 s1 = Student("Aman", 20, "aman@gmail.com", "Python")
 s2 = Student("Riya", 22, "riya@gmail.com", "Java")
 s3 = Student("Priya", 22, "priya@gmail.com", "Javascript")
@@ -329,3 +325,8 @@ Attributes set with `self.` in `__init__` are **instance attributes**. Each obje
 **6. Why put `self.marks = []` inside `__init__`, not directly in the class body?**
 
 A list written in the class body is shared by **every** object. `s1.marks.append(90)` would add 90 to all students' marks. Inside `__init__`, each object gets its own new list. This is the same trap as the mutable default argument from Part 13.
+
+---
+
+| [← Part 18: Exception Handling](18-exception-handling.md) | [🏠 All Parts](../README.md#course-contents) | &nbsp; |
+|:---|:---:|---:|

@@ -1,6 +1,6 @@
-# Variables & Data Types
+[🏠 Home](../README.md) · **Part 2 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 2 of the course. Simple explanations, real examples, nothing extra.
+# Variables & Data Types
 
 ---
 
@@ -312,3 +312,8 @@ x = "Python"
 - `type()` tells you the type of any object.
 - `int`, `float`, `bool`, `str`, `tuple` are **immutable**. `list`, `set`, `dict` are **mutable**.
 - Reassigning a variable is **not** the same as changing an object.
+
+---
+
+| [← Part 1: Introduction to Python](01-introduction-to-python.md) | [🏠 All Parts](../README.md#course-contents) | [Part 3: Type Conversion & User Input →](03-type-conversion-and-user-input.md) |
+|:---|:---:|---:|

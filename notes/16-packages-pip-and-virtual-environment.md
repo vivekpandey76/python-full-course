@@ -1,6 +1,6 @@
-# Packages, pip & Virtual Environment
+[🏠 Home](../README.md) · **Part 16 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 16 of the course. Code first, short explanations, nothing extra.
+# Packages, pip & Virtual Environment
 
 ---
 
@@ -288,3 +288,8 @@ Both show installed packages. `pip freeze` prints them as `name==version`, ready
 **6. You ran `pip install requests` but `import requests` gives `ModuleNotFoundError`. Why?**
 
 pip installed it into a different Python than the one running your code (for example, a venv is not active, or VS Code picked another interpreter). Activate the venv, or install with `python -m pip install requests`, and check the interpreter in VS Code.
+
+---
+
+| [← Part 15: Modules](15-modules.md) | [🏠 All Parts](../README.md#course-contents) | [Part 17: File Handling →](17-file-handling.md) |
+|:---|:---:|---:|

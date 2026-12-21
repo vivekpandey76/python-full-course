@@ -1,6 +1,6 @@
-# Type Conversion & User Input
+[🏠 Home](../README.md) · **Part 3 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 3 of the course. Simple explanations, real examples, nothing extra.
+# Type Conversion & User Input
 
 ---
 
@@ -459,7 +459,6 @@ print(z, type(z))              # 10 <class 'str'>
 print(bool(100))               # True
 print(bool(0))                 # False
 
-
 # --- Taking input ---
 name = input("Enter your name: ")
 print(name, type(name))                    # str
@@ -469,7 +468,6 @@ print(age + 5)                             # works, it's an int now
 
 salary = float(input("Enter your salary: "))
 print(salary, type(salary))                # float
-
 
 # --- Multiple inputs ---
 name, age = input("Enter your name and age: ").split()
@@ -566,3 +564,8 @@ height: 5.9 <class 'float'>
 - `split()` breaks one line into a list of strings, then unpack it: `name, city = input().split()`. The number of words must match the number of variables.
 - `map(int, ...)` converts every piece at once: `a, b = map(int, input().split())`.
 - `TypeError` → wrong type for the operation. `ValueError` → right type, impossible value.
+
+---
+
+| [← Part 2: Variables & Data Types](02-variables-and-data-types.md) | [🏠 All Parts](../README.md#course-contents) | [Part 4: Operators →](04-operators.md) |
+|:---|:---:|---:|

@@ -1,6 +1,6 @@
-# Dictionaries
+[🏠 Home](../README.md) · **Part 11 of 19** · [▶️ Watch the course](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)
 
-Notes for Part 11 of the course. Code first, short explanations, nothing extra.
+# Dictionaries
 
 ---
 
@@ -554,3 +554,8 @@ print(swapped)
 ```
 
 This only works cleanly when the values are unique. If two keys share a value, one of them is lost.
+
+---
+
+| [← Part 10: Sets](10-sets.md) | [🏠 All Parts](../README.md#course-contents) | [Part 12: Interview Questions on Collections →](12-interview-questions-on-collections.md) |
+|:---|:---:|---:|
