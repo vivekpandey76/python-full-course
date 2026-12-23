@@ -13,7 +13,7 @@ Every part of the video course has one clear, example-first markdown file.
 **▶️ [Watch the full course on YouTube](https://www.youtube.com/watch?v=56txOonS3xQ&list=PLADwcJfRlKGw)**
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Parts](https://img.shields.io/badge/Parts-19-success)
+![Parts](https://img.shields.io/badge/Parts-20-success)
 ![Level](https://img.shields.io/badge/Level-Beginner-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -93,6 +93,7 @@ Each note follows the same pattern: **code first, short explanation, practice qu
 | Part | Topic | What You Learn |
 |:---:|---|---|
 | 19 | [Classes & Objects](notes/19-classes-and-objects.md) | Class vs object, `__init__`, `self`, methods, list of objects |
+| 20 | [Variables & Methods](notes/20-variables-and-methods.md) | Instance vs class variables, instance methods, `@classmethod`, `@staticmethod` |
 
 > 🚧 More OOP parts are on the way. Star or watch the repo to get updates.
 
@@ -139,10 +140,10 @@ Every note has **Previous / Next** links at the bottom, so you can read the cour
 
 ```
 python-full-course/
-├── notes/                  # One markdown file per part, numbered 01 to 19
+├── notes/                  # One markdown file per part, numbered 01 to 20
 │   ├── 01-introduction-to-python.md
 │   ├── ...
-│   └── 19-classes-and-objects.md
+│   └── 20-variables-and-methods.md
 ├── main.py                 # Practice code for the current part
 ├── notes.txt               # Rough notes for the part being recorded
 ├── LICENSE
